@@ -1,0 +1,417 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Từ điển TRS6</title>
+<meta name="claude:search" content="Từ điển tra cứu từ vựng tiếng Anh TRS6 với nghĩa tiếng Việt. Gõ từ tiếng Anh hoặc tiếng Việt để tìm ngay, lọc theo Part, nhóm màu, từ loại, sắp xếp A–Z, nghe phát âm, đánh dấu sao và ẩn nghĩa để tự kiểm tra. Giao diện giống một cuốn từ điển bỏ túi, gồm 298 mục từ.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<style>
+/* Layout: one narrow reading column, sticky search on top, dictionary rows as word | meaning | actions. */
+:root{
+  --bg:#F4F6F9; --surface:#FFFFFF; --ink:#151922; --muted:#5A6272; --line:#E0E4EB; --line-strong:#C9CFDA;
+  --accent:#3347D1; --accent-ink:#FFFFFF; --accent-soft:#E7EAFB;
+  --hl:#FFE680; --hl-ink:#151922; --star:#D99A00; --sheen:#EDF0F5;
+  --pos-n-bg:#E3EEFB; --pos-n-fg:#1B4F93;
+  --pos-v-bg:#E1F3E7; --pos-v-fg:#1E6A3A;
+  --pos-adj-bg:#EFE6FA; --pos-adj-fg:#5B2E99;
+  --pos-adv-bg:#FCEBDD; --pos-adv-fg:#8A4310;
+  --pos-x-bg:#EAECF1; --pos-x-fg:#4A5262;
+  --g0:#FFF200; --g1:#9DC3E6; --g2:#F4B183; --g3:#A9D18E; --g4:#C9CCD2;
+  --dot-ring:rgba(20,25,34,.28);
+  --font-head:"Newsreader","Iowan Old Style","Georgia",serif;
+  --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1117; --surface:#161B24; --ink:#E9ECF3; --muted:#9BA4B6; --line:#262D3A; --line-strong:#3A4354;
+    --accent:#93A0FF; --accent-ink:#0E1117; --accent-soft:#222A4F;
+    --hl:#6B5700; --hl-ink:#FFF3C4; --star:#F2B320; --sheen:#1E2430;
+    --pos-n-bg:#1C2D45; --pos-n-fg:#9CC4F5;
+    --pos-v-bg:#1B3325; --pos-v-fg:#92D4A9;
+    --pos-adj-bg:#2D2145; --pos-adj-fg:#C9ADF2;
+    --pos-adv-bg:#40281A; --pos-adv-fg:#F2B98A;
+    --pos-x-bg:#252B37; --pos-x-fg:#A9B2C4;
+    --dot-ring:rgba(255,255,255,.35);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1117; --surface:#161B24; --ink:#E9ECF3; --muted:#9BA4B6; --line:#262D3A; --line-strong:#3A4354;
+  --accent:#93A0FF; --accent-ink:#0E1117; --accent-soft:#222A4F;
+  --hl:#6B5700; --hl-ink:#FFF3C4; --star:#F2B320; --sheen:#1E2430;
+  --pos-n-bg:#1C2D45; --pos-n-fg:#9CC4F5;
+  --pos-v-bg:#1B3325; --pos-v-fg:#92D4A9;
+  --pos-adj-bg:#2D2145; --pos-adj-fg:#C9ADF2;
+  --pos-adv-bg:#40281A; --pos-adv-fg:#F2B98A;
+  --pos-x-bg:#252B37; --pos-x-fg:#A9B2C4;
+  --dot-ring:rgba(255,255,255,.35);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-ui);font-size:15px;line-height:1.5;
+  padding-block:0 3rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:880px;margin-inline:auto}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.top{padding-block:1.6rem 1rem;display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}
+.top h1{font-family:var(--font-head);font-weight:600;font-size:2rem;line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.top p{margin:0;color:var(--muted);font-size:.9rem}
+.top b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* search */
+.searchbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);padding-block:.5rem .75rem}
+.search{position:relative;display:flex;align-items:center}
+.search svg{position:absolute;left:.95rem;width:20px;height:20px;color:var(--muted);pointer-events:none}
+.search input{width:100%;height:3.1rem;padding:0 6.2rem 0 2.9rem;border:1.5px solid var(--line-strong);border-radius:12px;background:var(--surface);font-size:1.05rem;outline:none;
+  transition:border-color .15s,box-shadow .15s}
+.search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search .end{position:absolute;right:.55rem;display:flex;align-items:center;gap:.4rem}
+.search kbd{font:500 .75rem var(--font-ui);border:1px solid var(--line-strong);border-radius:5px;padding:.05rem .4rem;color:var(--muted);background:var(--sheen)}
+.search .clear{border:0;background:var(--sheen);width:1.9rem;height:1.9rem;border-radius:50%;cursor:pointer;color:var(--muted);display:none;align-items:center;justify-content:center;font-size:1.1rem;line-height:1}
+.search .clear:hover{color:var(--ink)}
+.has-q .search .clear{display:inline-flex}
+.has-q .search kbd{display:none}
+
+/* filters */
+.filters{display:grid;gap:.7rem;padding-block:.25rem 1rem}
+.frow{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;min-width:0}
+.flabel{font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);min-width:4.6rem}
+.seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:9px;background:var(--surface);overflow:hidden}
+.seg button{border:0;background:transparent;padding:.35rem .8rem;cursor:pointer;font-size:.88rem;color:var(--muted);border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.chip{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line-strong);background:var(--surface);border-radius:999px;padding:.28rem .75rem;cursor:pointer;font-size:.86rem;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.chip .dot{width:.8rem;height:.8rem}
+.dot{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px var(--dot-ring);flex:none}
+.sel{border:1px solid var(--line-strong);background:var(--surface);border-radius:9px;padding:.35rem .6rem;font-size:.88rem;cursor:pointer}
+.spacer{flex:1 1 auto}
+.linkbtn{border:0;background:none;color:var(--accent);cursor:pointer;font-size:.88rem;padding:.2rem .3rem;text-decoration:underline;text-underline-offset:3px}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .6rem;align-items:center}
+.status{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;color:var(--muted);font-size:.86rem;margin-bottom:.5rem}
+.status b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* A-Z jump */
+.az{display:flex;flex-wrap:wrap;gap:.2rem;margin-bottom:.8rem}
+.az button{width:1.9rem;height:1.9rem;border:1px solid var(--line);background:var(--surface);border-radius:7px;cursor:pointer;font-size:.82rem;font-weight:600;color:var(--accent);text-transform:uppercase}
+.az button:hover{background:var(--accent-soft)}
+
+/* list */
+.list{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:clip}
+.sect{position:sticky;top:calc(env(safe-area-inset-top,0px) + 4.1rem);z-index:5;display:flex;align-items:center;gap:.5rem;padding:.45rem 1rem;background:var(--sheen);border-bottom:1px solid var(--line);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sect.letter{font-family:var(--font-head);font-size:1.25rem;letter-spacing:0;text-transform:uppercase;color:var(--accent);padding-block:.2rem}
+.entry{display:grid;grid-template-columns:minmax(9rem,15rem) minmax(0,1fr) auto;gap:.3rem 1.2rem;padding:.85rem 1rem;border-bottom:1px solid var(--line);align-items:start}
+.entry:last-child{border-bottom:0}
+.entry:hover{background:color-mix(in srgb,var(--accent-soft) 45%,transparent)}
+.w{font-family:var(--font-head);font-weight:600;font-size:1.35rem;line-height:1.2;margin:0;overflow-wrap:anywhere}
+.src{display:flex;flex-wrap:wrap;gap:.2rem .7rem;margin-top:.3rem;color:var(--muted);font-size:.74rem}
+.src span{display:inline-flex;align-items:center;gap:.3rem}
+.mean{min-width:0;display:grid;gap:.3rem;padding-top:.1rem}
+.sense{margin:0;display:flex;gap:.55rem;align-items:baseline}
+.sense .t{min-width:0;overflow-wrap:anywhere}
+.sense .none{color:var(--muted);font-style:italic}
+.pos{flex:none;font-size:.72rem;font-weight:600;padding:.05rem .45rem;border-radius:5px;font-style:italic;background:var(--pos-x-bg);color:var(--pos-x-fg);white-space:nowrap}
+.pos-n{background:var(--pos-n-bg);color:var(--pos-n-fg)}
+.pos-v{background:var(--pos-v-bg);color:var(--pos-v-fg)}
+.pos-adj{background:var(--pos-adj-bg);color:var(--pos-adj-fg)}
+.pos-adv{background:var(--pos-adv-bg);color:var(--pos-adv-fg)}
+.acts{display:flex;gap:.15rem}
+.ib{width:2.15rem;height:2.15rem;border:0;background:transparent;border-radius:8px;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;justify-content:center}
+.ib:hover{background:var(--sheen);color:var(--ink)}
+.ib svg{width:19px;height:19px}
+.ib.star[aria-pressed="true"]{color:var(--star)}
+.ib.star[aria-pressed="true"] svg{fill:currentColor}
+.ib.say.on{color:var(--accent)}
+mark{background:var(--hl);color:var(--hl-ink);border-radius:3px;padding:0 .05em}
+
+/* hide-meaning (self-test) */
+.hide .entry:not(.shown) .mean{filter:blur(7px);opacity:.75;cursor:pointer;user-select:none}
+.hide .entry:not(.shown) .mean::after{content:"";position:absolute}
+.hide .mean{cursor:pointer}
+.hint{display:none;color:var(--muted);font-size:.84rem;margin:0 0 .6rem}
+.hide .hint{display:block}
+
+.empty{padding:2.4rem 1.2rem;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line-strong);border-radius:14px}
+.empty strong{display:block;color:var(--ink);font-family:var(--font-head);font-size:1.25rem;margin-bottom:.3rem}
+footer{margin-top:1.6rem;color:var(--muted);font-size:.8rem}
+
+@media (max-width:640px){
+  .top h1{font-size:1.7rem}
+  .entry{grid-template-columns:minmax(0,1fr) auto;padding:.8rem .9rem}
+  .entry .mean{grid-column:1 / -1;grid-row:2}
+  .acts{grid-column:2;grid-row:1}
+  .flabel{min-width:4.2rem}
+  .filters{gap:.55rem}
+  .chip{padding:.25rem .65rem;font-size:.84rem}
+  .frow .frow{flex:1 1 0}
+  .search kbd{display:none}
+  .search input{padding-right:3.1rem}
+  .sect{top:calc(env(safe-area-inset-top,0px) + 4rem)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap" id="app">
+  <div class="top">
+    <h1>Từ điển TRS6</h1>
+    <p><b id="total">0</b> mục từ · Part 1 và Part 2</p>
+  </div>
+
+  <div class="searchbar">
+    <label class="search" for="q">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Tìm từ tiếng Anh hoặc nghĩa tiếng Việt" aria-label="Tìm kiếm từ vựng">
+      <span class="end"><button class="clear" id="clear" type="button" aria-label="Xóa tìm kiếm">×</button><kbd>/</kbd></span>
+    </label>
+  </div>
+
+  <section class="filters" aria-label="Bộ lọc">
+    <div class="frow"><span class="flabel">Phần</span>
+      <div class="seg" id="part" role="group" aria-label="Lọc theo phần">
+        <button type="button" data-v="0" aria-pressed="true">Tất cả</button>
+        <button type="button" data-v="1" aria-pressed="false">Part 1</button>
+        <button type="button" data-v="2" aria-pressed="false">Part 2</button>
+      </div>
+    </div>
+    <div class="frow"><span class="flabel">Nhóm màu</span><div class="frow" id="groups" role="group" aria-label="Lọc theo nhóm màu"></div></div>
+    <div class="frow"><span class="flabel">Từ loại</span><div class="frow" id="poss" role="group" aria-label="Lọc theo từ loại"></div></div>
+    <div class="frow"><span class="flabel">Hiển thị</span>
+      <select class="sel" id="sort" aria-label="Sắp xếp">
+        <option value="file">Thứ tự trong file</option>
+        <option value="az">A → Z</option>
+      </select>
+      <button type="button" class="chip" id="fav" aria-pressed="false">★ Đã lưu <span id="favn">0</span></button>
+      <button type="button" class="chip" id="hide" aria-pressed="false">Ẩn nghĩa để tự kiểm tra</button>
+    </div>
+  </section>
+
+  <div class="status"><span id="count" aria-live="polite"></span><button type="button" class="linkbtn" id="reset" hidden>Xóa bộ lọc</button></div>
+  <p class="hint">Chạm vào ô nghĩa để hiện đáp án.</p>
+  <div class="az" id="az" hidden></div>
+  <ul class="list" id="list"></ul>
+  <div class="empty" id="empty" hidden></div>
+  <footer>Nguồn: TRS6 – Word list (color-coded). Màu của nhóm được giữ đúng như trong file Excel.</footer>
+</div>
+
+<script type="application/json" id="data">[{"w":"tactical loss","s":[{"p":["n"],"t":"thua có chiến lược (cố tình thua để đạt được lơi ích cao hơn)"}],"src":[{"part":1,"g":0}]},{"w":"strategic","s":[{"p":["adj"],"t":"có tính chiến lược"}],"src":[{"part":1,"g":0}]},{"w":"the vast number of","s":[{"p":["n"],"t":"số lượng lớn"}],"src":[{"part":1,"g":0}]},{"w":"resource allocation","s":[{"p":["n"],"t":"sự phân bổ tài nguyên"}],"src":[{"part":1,"g":0}]},{"w":"eventual","s":[{"p":["adj"],"t":"cuối cùng"}],"src":[{"part":1,"g":0}]},{"w":"sphere","s":[{"p":["n"],"t":"hình cầu, quả cầu, khối cầu"},{"p":["n"],"t":"lĩnh vực hoạt động"}],"src":[{"part":1,"g":0}]},{"w":"self-identity","s":[{"p":["n"],"t":"tự ý thức về bản thân, bản sắc"}],"src":[{"part":1,"g":0}]},{"w":"correspond to","s":[{"p":["v"],"t":"tương ứng với"}],"src":[{"part":1,"g":0}]},{"w":"episodic","s":[{"p":["adj"],"t":"thuộc đoạn , hồi, tình tiết; chia ra từng đoạn , hồi"}],"src":[{"part":1,"g":0}]},{"w":"generic","s":[{"p":["adj"],"t":"chung chung"}],"src":[{"part":1,"g":0}]},{"w":"life-threatening events","s":[{"p":["n"],"t":"những sự kiện đe dọa đến mạng sống"}],"src":[{"part":1,"g":0}]},{"w":"fluid","s":[{"p":["adj"],"t":"linh hoạt, dễ thay đổi"}],"src":[{"part":1,"g":0}]},{"w":"patriotism","s":[{"p":["n"],"t":"lòng yêu nước"}],"src":[{"part":1,"g":0}]},{"w":"engage in","s":[{"p":["v"],"t":"tham gia vào"}],"src":[{"part":1,"g":0}]},{"w":"nationalistic pride","s":[{"p":["n"],"t":"lòng tự hào dân tộc"}],"src":[{"part":1,"g":0}]},{"w":"foster","s":[{"p":["v"],"t":"nuôi dưỡng, bồi dưỡng"}],"src":[{"part":1,"g":0}]},{"w":"reinforcement","s":[{"p":["n"],"t":"sự củng cố"}],"src":[{"part":1,"g":0}]},{"w":"diplomatic status","s":[{"p":["n"],"t":"tình trạng ngoại giao"}],"src":[{"part":1,"g":0}]},{"w":"indisputable","s":[{"p":["adj"],"t":"không thể chối cãi"}],"src":[{"part":1,"g":0}]},{"w":"antiquity","s":[{"p":["n"],"t":"cổ xưa"}],"src":[{"part":1,"g":0}]},{"w":"downfall","s":[{"p":["n"],"t":"sự sụp đổ"}],"src":[{"part":1,"g":0}]},{"w":"cede","s":[{"p":["v"],"t":"từ bỏ, nhượng lại"}],"src":[{"part":1,"g":0}]},{"w":"scarcely","s":[{"p":["adv"],"t":"hẩu như không"}],"src":[{"part":1,"g":0}]},{"w":"make perfect sense","s":[{"p":["v"],"t":"hoàn toàn hợp lý"}],"src":[{"part":1,"g":0}]},{"w":"equivalent","s":[{"p":["n"],"t":"sự tương đương"}],"src":[{"part":1,"g":0}]},{"w":"curb","s":[{"p":["v"],"t":"làm hạn chế, kiềm chế lại"}],"src":[{"part":1,"g":0}]},{"w":"discipline","s":[{"p":["n"],"t":"kỷ luật"}],"src":[{"part":1,"g":0}]},{"w":"predominantly","s":[{"p":["adv"],"t":"phần lớn, chủ yếu"}],"src":[{"part":1,"g":0}]},{"w":"resuscitate","s":[{"p":["v"],"t":"làm sống lại, phục hồi lại"}],"src":[{"part":1,"g":0}]},{"w":"allegiance","s":[{"p":["n"],"t":"lòng trung thành"}],"src":[{"part":1,"g":0},{"part":2,"g":0}]},{"w":"critical","s":[{"p":["adj"],"t":"rất quan trọng, cần thiết"}],"src":[{"part":1,"g":1}]},{"w":"protectionist legislations","s":[{"p":["n"],"t":"chính sách bảo hộ"}],"src":[{"part":1,"g":1}]},{"w":"free trade","s":[{"p":["n"],"t":"thương mại tự do"}],"src":[{"part":1,"g":1}]},{"w":"specialize in","s":[{"p":["v"],"t":"chuyên môn hóa về"}],"src":[{"part":1,"g":1}]},{"w":"tackle","s":[{"p":["v"],"t":"giải quyết"}],"src":[{"part":1,"g":1}]},{"w":"counterintuitive","s":[{"p":["adj"],"t":"phản trực giác, khó tin"}],"src":[{"part":1,"g":1}]},{"w":"robust","s":[{"p":["adj"],"t":"mạnh mẽ"}],"src":[{"part":1,"g":1}]},{"w":"leverage","s":[{"p":["v"],"t":"tận dụng"}],"src":[{"part":1,"g":1}]},{"w":"restrictive tariff","s":[{"p":["n"],"t":"thuế quan nhằm hạn chế (hạn chế hàng nhập khẩu)"}],"src":[{"part":1,"g":1}]},{"w":"wrongheadedly","s":[{"p":["adv"],"t":"một cách sai lầm, biết sai nhưng vẫn ngoan cố"}],"src":[{"part":1,"g":1}]},{"w":"go awry","s":[{"p":["v"],"t":"trở nên tồi tệ, không đúng dự định"}],"src":[{"part":1,"g":1}]},{"w":"opt for","s":[{"p":["v"],"t":"lựa chọn"}],"src":[{"part":1,"g":1}]},{"w":"protectionist measure","s":[{"p":["n"],"t":"biện pháp bảo hộ"}],"src":[{"part":1,"g":1}]},{"w":"import quota","s":[{"p":["n"],"t":"hạn ngạch nhập khẩu"}],"src":[{"part":1,"g":1}]},{"w":"financial prosperity","s":[{"p":["n"],"t":"sự thịnh vượng tài chính"}],"src":[{"part":1,"g":1}]},{"w":"market superiority","s":[{"p":["n"],"t":"vị thế vượt trội trên thị trường"}],"src":[{"part":1,"g":1}]},{"w":"retaliatory","s":[{"p":["adj"],"t":"nhằm trả đũa"}],"src":[{"part":1,"g":1}]},{"w":"rally","s":[{"p":["v"],"t":"tập hợp lại"}],"src":[{"part":1,"g":1}]},{"w":"savvy","s":[{"p":["adj"],"t":"khôn ngoan"}],"src":[{"part":1,"g":1}]},{"w":"opportunity cost","s":[{"p":["n"],"t":"chi phí cơ hội"}],"src":[{"part":1,"g":1}]},{"w":"incur","s":[{"p":["v"],"t":"phát sinh (chi phí)"}],"src":[{"part":1,"g":1}]},{"w":"prospective","s":[{"p":["adj"],"t":"tương lai, sắp tới"}],"src":[{"part":1,"g":1}]},{"w":"innumerable","s":[{"p":["adj"],"t":"vô số, không đếm xuể"}],"src":[{"part":1,"g":1}]},{"w":"analogous","s":[{"p":["adj"],"t":"tương tự"}],"src":[{"part":1,"g":1}]},{"w":"ostensibly","s":[{"p":["adv"],"t":"bề ngoài là, tỏ ra là"}],"src":[{"part":1,"g":1}]},{"w":"devolve into","s":[{"p":["v"],"t":"biến thành"}],"src":[{"part":1,"g":1}]},{"w":"hiccup","s":[{"p":["n"],"t":"trục trặc"}],"src":[{"part":1,"g":1}]},{"w":"sanctions","s":[{"p":["n"],"t":"chế tài, hình phạt"}],"src":[{"part":1,"g":1}]},{"w":"enact","s":[{"p":["v"],"t":"ban hành"},{"p":["n"],"t":"ban hành đạo luật"}],"src":[{"part":1,"g":1},{"part":2,"g":1}]},{"w":"even-handed","s":[{"p":["adv"],"t":"công bằng, không thiên vị"}],"src":[{"part":1,"g":1}]},{"w":"antigen","s":[{"p":["n"],"t":"kháng nguyên"}],"src":[{"part":1,"g":2}]},{"w":"antibody","s":[{"p":["n"],"t":"kháng thể"}],"src":[{"part":1,"g":2}]},{"w":"pathogen","s":[{"p":["n"],"t":"mầm bệnh"}],"src":[{"part":1,"g":2}]},{"w":"ward off","s":[{"p":["v"],"t":"đẩy lùi"}],"src":[{"part":1,"g":2}]},{"w":"trigger","s":[{"p":["v"],"t":"kích hoạt"}],"src":[{"part":1,"g":2}]},{"w":"the bona fide disease","s":[{"p":["n"],"t":"bệnh thật"}],"src":[{"part":1,"g":2}]},{"w":"attenuated","s":[{"p":["adj"],"t":"bị làm suy yếu"}],"src":[{"part":1,"g":2}]},{"w":"inoculate","s":[{"p":["v"],"t":"tiêm chủng"}],"src":[{"part":1,"g":2}]},{"w":"render =cause","s":[{"p":["v"],"t":"làm cho"}],"src":[{"part":1,"g":2}]},{"w":"livelong immunity","s":[{"p":["n"],"t":"sự miễn dịch trọn đời"}],"src":[{"part":1,"g":2}]},{"w":"administer","s":[{"p":["v"],"t":"(trong cụm administer the vaccine) cung cấp vaccine cho người bệnh (có thể bằng đường uống hoặc đường tiêm)"}],"src":[{"part":1,"g":2}]},{"w":"mutate","s":[{"p":["v"],"t":"đột biến"}],"src":[{"part":1,"g":2}]},{"w":"symptom","s":[{"p":["n"],"t":"triệu chứng"}],"src":[{"part":1,"g":2}]},{"w":"needle","s":[{"p":["n"],"t":"kim tiêm"}],"src":[{"part":1,"g":2}]},{"w":"trauma","s":[{"p":["n"],"t":"tổn thương, chấn thương"}],"src":[{"part":1,"g":2}]},{"w":"autism","s":[{"p":["n"],"t":"chứng tự kỷ"}],"src":[{"part":1,"g":2}]},{"w":"outbreak","s":[{"p":["n"],"t":"sự bùng phát dịch bệnh"}],"src":[{"part":1,"g":2}]},{"w":"contagious","s":[{"p":["adj"],"t":"lây lan, lây nhiễm"}],"src":[{"part":1,"g":2}]},{"w":"polio","s":[{"p":["n"],"t":"bệnh bại liệt"}],"src":[{"part":1,"g":2}]},{"w":"epidemic","s":[{"p":["n"],"t":"dịch bệnh, nạn dịch"}],"src":[{"part":1,"g":2}]},{"w":"paralysis","s":[{"p":["n"],"t":"chứng bại liệt"}],"src":[{"part":1,"g":2}]},{"w":"eradicate","s":[{"p":["v"],"t":"diệt trừ, xóa bỏ"}],"src":[{"part":1,"g":2}]},{"w":"infiltrate","s":[{"p":["v"],"t":"xâm nhập"}],"src":[{"part":1,"g":2}]},{"w":"sterilize","s":[{"p":["v"],"t":"làm vô sinh"}],"src":[{"part":1,"g":2}]},{"w":"elicit","s":[{"p":["v"],"t":"kích thích, gây ra"}],"src":[{"part":1,"g":2}]},{"w":"maladies","s":[{"p":["n"],"t":"bệnh tật"}],"src":[{"part":1,"g":2}]},{"w":"nonreplicating","s":[{"p":["adj"],"t":"không có khả năng nhân lên"}],"src":[{"part":1,"g":2}]},{"w":"well tolerated","s":[{"p":["adj"],"t":"được dung nạp tốt (ít gây ra tác dụng phụ)"}],"src":[{"part":1,"g":2}]},{"w":"foresee","s":[{"p":["v"],"t":"thấy trước"}],"src":[{"part":1,"g":2}]},{"w":"utilize","s":[{"p":["v"],"t":"sử dụng"}],"src":[{"part":1,"g":2}]},{"w":"inherent ability","s":[{"p":["n"],"t":"khả năng vốn có"}],"src":[{"part":1,"g":3}]},{"w":"hone","s":[{"p":["v"],"t":"trau dồi"}],"src":[{"part":1,"g":3}]},{"w":"intellectual","s":[{"p":["adj"],"t":"thuộc về trí tuệ"}],"src":[{"part":1,"g":3}]},{"w":"beyond","s":[{"p":["prep"],"t":"vượt ra ngoài"}],"src":[{"part":1,"g":3}]},{"w":"encompass","s":[{"p":["v"],"t":"bao gồm"}],"src":[{"part":1,"g":3}]},{"w":"spatially constrained","s":[{"p":["adj"],"t":"bị giới hạn về mặt không gian"}],"src":[{"part":1,"g":3}]},{"w":"usher in","s":[{"p":["v"],"t":"mở ra"}],"src":[{"part":1,"g":3}]},{"w":"ruthlessly","s":[{"p":["adv"],"t":"một cách tàn nhẫn, tàn bạo"}],"src":[{"part":1,"g":3}]},{"w":"virtue","s":[{"p":["n"],"t":"đức hạnh"}],"src":[{"part":1,"g":3}]},{"w":"extant","s":[{"p":["adj"],"t":"còn lại, còn tồn tại (theo thời gian)"}],"src":[{"part":1,"g":3}]},{"w":"ethnocentric","s":[{"p":["adj"],"t":"phân biệt dân tộc"}],"src":[{"part":1,"g":3}]},{"w":"overstated","s":[{"p":["v"],"t":"nói quá, phóng đại"}],"src":[{"part":1,"g":3}]},{"w":"flourish","s":[{"p":["v"],"t":"phát triển mạnh mẽ"}],"src":[{"part":1,"g":3}]},{"w":"envision","s":[{"p":["v"],"t":"hình dung, mường tượng"}],"src":[{"part":1,"g":3}]},{"w":"contemporary","s":[{"p":["adj"],"t":"đương thời, đương đại"}],"src":[{"part":1,"g":3}]},{"w":"hypothesize","s":[{"p":["v"],"t":"đưa ra giả thuyết"}],"src":[{"part":1,"g":3}]},{"w":"doctrine","s":[{"p":["n"],"t":"học thuyết, giáo lý"}],"src":[{"part":1,"g":3}]},{"w":"betterment","s":[{"p":["n"],"t":"sự cải thiện, sự tốt hơn"}],"src":[{"part":1,"g":3}]},{"w":"pepper","s":[{"p":["v"],"t":"hỏi dồn dập"}],"src":[{"part":1,"g":3}]},{"w":"dialectic","s":[{"p":["n"],"t":"phép biện chứng"}],"src":[{"part":1,"g":3}]},{"w":"ambiguity","s":[{"p":["n"],"t":"sự tối nghĩa, mơ hồ"}],"src":[{"part":1,"g":3}]},{"w":"conceive","s":[{"p":["v"],"t":"nhìn nhận, nhận định"}],"src":[{"part":1,"g":3}]},{"w":"manipulation","s":[{"p":["n"],"t":"sự thao túng"}],"src":[{"part":1,"g":3}]},{"w":"unskillfully","s":[{"p":["adv"],"t":"một cách vụng về"}],"src":[{"part":1,"g":3}]},{"w":"disciples","s":[{"p":["n"],"t":"đệ tử, học trò"}],"src":[{"part":1,"g":3}]},{"w":"cultivate","s":[{"p":["v"],"t":"gieo trồng, vun xới"}],"src":[{"part":1,"g":3}]},{"w":"prevailing","s":[{"p":["adj"],"t":"thịnh hành, phổ biến"}],"src":[{"part":1,"g":3}]},{"w":"hallmark","s":[{"p":["n"],"t":"dấu ấn"}],"src":[{"part":1,"g":3}]},{"w":"approach","s":[{"p":["n","v"],"t":"tiếp cận, cách tiếp cận"}],"src":[{"part":1,"g":3}]},{"w":"deferential","s":[{"p":["adj"],"t":"tôn kính, cung kính"}],"src":[{"part":1,"g":3}]},{"w":"respiratory system","s":[{"p":["n"],"t":"hệ hô hấp"}],"src":[{"part":1,"g":4}]},{"w":"pollutant","s":[{"p":["n"],"t":"chất ô nhiễm"}],"src":[{"part":1,"g":4}]},{"w":"particulate","s":[{"p":["n"],"t":"hạt"}],"src":[{"part":1,"g":4}]},{"w":"penetrate","s":[{"p":["v"],"t":"xuyên qua, thâm nhập"}],"src":[{"part":1,"g":4}]},{"w":"diffuse","s":[{"p":["v"],"t":"khuếch tán, phân tán"}],"src":[{"part":1,"g":4}]},{"w":"cardiovascular system","s":[{"p":["adj"],"t":"hệ thống tim mạch"}],"src":[{"part":1,"g":4}]},{"w":"combustion","s":[{"p":["n"],"t":"sự đốt cháy"}],"src":[{"part":1,"g":4}]},{"w":"exhaust","s":[{"p":["n"],"t":"khí thải"}],"src":[{"part":1,"g":4}]},{"w":"vehicular pollution","s":[{"p":["n"],"t":"ô nhiễm do phương tiện giao thông"}],"src":[{"part":1,"g":4}]},{"w":"ashma","s":[{"p":["n"],"t":"bệnh hen xuyễn"}],"src":[{"part":1,"g":4}]},{"w":"eliminate","s":[{"p":["v"],"t":"loại bỏ, loại trừ"}],"src":[{"part":1,"g":4}]},{"w":"stationary","s":[{"p":["adj"],"t":"đứng im"}],"src":[{"part":1,"g":4}]},{"w":"scrutiny","s":[{"p":["n"],"t":"sự giám sát chặt chẽ"}],"src":[{"part":1,"g":4}]},{"w":"advent","s":[{"p":["n"],"t":"sự ra đời, sự có mặt"}],"src":[{"part":1,"g":4}]},{"w":"have merit","s":[{"p":["v"],"t":"xứng đáng được công nhận"}],"src":[{"part":1,"g":4}]},{"w":"deplorable","s":[{"p":["adj"],"t":"tồi tệ, tệ hại"}],"src":[{"part":1,"g":4}]},{"w":"absorb","s":[{"p":["v"],"t":"hấp thụ, hấp thu"}],"src":[{"part":1,"g":4}]},{"w":"sustainable","s":[{"p":["adj"],"t":"bền vững, thân thiện với môi trường"}],"src":[{"part":1,"g":4}]},{"w":"culprits","s":[{"p":["n"],"t":"thủ phạm, nguyên nhân"}],"src":[{"part":1,"g":4}]},{"w":"stringent","s":[{"p":["adj"],"t":"nghiêm ngặt, nghiêm khắc"}],"src":[{"part":1,"g":4}]},{"w":"wither","s":[{"p":["v"],"t":"làm khô héo"}],"src":[{"part":1,"g":4}]},{"w":"stride","s":[{"p":["n"],"t":"bước tiến"}],"src":[{"part":1,"g":4}]},{"w":"aggregate","s":[{"p":["adj"],"t":"tổng"}],"src":[{"part":1,"g":4}]},{"w":"fine particulate","s":[{"p":["n"],"t":"hạt mịn"}],"src":[{"part":1,"g":4}]},{"w":"plagued","s":[{"p":["adj"],"t":"bị ảnh hưởng nghiêm trọng"}],"src":[{"part":1,"g":4}]},{"w":"filtration","s":[{"p":["n"],"t":"(danh từ của động từ filter) sự lọc"}],"src":[{"part":1,"g":4}]},{"w":"conventional","s":[{"p":["adj"],"t":"truyền thống, thông thường"}],"src":[{"part":1,"g":4}]},{"w":"scalable","s":[{"p":["adj"],"t":"có thể mở rộng, có thể phát triển theo quy mô lớn"}],"src":[{"part":1,"g":4}]},{"w":"potential","s":[{"p":["n"],"t":"tiềm năng"}],"src":[{"part":1,"g":4}]},{"w":"empirically","s":[{"p":["adv"],"t":"thực tế"}],"src":[{"part":1,"g":4}]},{"w":"advancement","s":[{"p":["n"],"t":"sự tiến bộ"}],"src":[{"part":2,"g":0}]},{"w":"preeminent","s":[{"p":["adj"],"t":"ưu tú, xuất sắc"}],"src":[{"part":2,"g":0}]},{"w":"antidiscrimination","s":[{"p":["n"],"t":"sự chống phân biệt"}],"src":[{"part":2,"g":0}]},{"w":"detrimental","s":[{"p":["adj"],"t":"có hại"}],"src":[{"part":2,"g":0}]},{"w":"segregationist","s":[{"p":["adj"],"t":"phân biệt chủng tộc"}],"src":[{"part":2,"g":0}]},{"w":"inequalities","s":[{"p":["n"],"t":"sự bất bình đẳng"}],"src":[{"part":2,"g":0}]},{"w":"civil disobedience","s":[{"p":["n"],"t":"bất tuân dân sự"}],"src":[{"part":2,"g":0}]},{"w":"boycott","s":[{"p":["v"],"t":"tẩy chay"}],"src":[{"part":2,"g":0}]},{"w":"inhumane","s":[{"p":["adj"],"t":"vô nhân đạo"}],"src":[{"part":2,"g":0}]},{"w":"unconscionable","s":[{"p":["adj"],"t":"vô lương tâm"}],"src":[{"part":2,"g":0}]},{"w":"nonviolent resistance","s":[{"p":["n"],"t":"sự phản kháng không bạo lực"}],"src":[{"part":2,"g":0}]},{"w":"succumb","s":[{"p":["v"],"t":"đầu hàng"}],"src":[{"part":2,"g":0}]},{"w":"plight","s":[{"p":["n"],"t":"cảnh ngộ"}],"src":[{"part":2,"g":0}]},{"w":"marginalize","s":[{"p":["v"],"t":"cô lập"}],"src":[{"part":2,"g":0}]},{"w":"ostracize","s":[{"p":["v"],"t":"tẩy chay"}],"src":[{"part":2,"g":0}]},{"w":"charismatic","s":[{"p":["adj"],"t":"thuyết phục, lôi cuốn"}],"src":[{"part":2,"g":0}]},{"w":"adhere to","s":[{"p":["v"],"t":"tuân thủ theo"}],"src":[{"part":2,"g":0}]},{"w":"emulate","s":[{"p":["v"],"t":"giả lập, bắt chước"}],"src":[{"part":2,"g":0}]},{"w":"militant","s":[{"p":["adj"],"t":"chiến đấu, có khuynh hướng sử dụng bạo lực"}],"src":[{"part":2,"g":0}]},{"w":"palatable","s":[{"p":["adj"],"t":"dễ chấp nhận"}],"src":[{"part":2,"g":0}]},{"w":"alienate","s":[{"p":["v"],"t":"làm cho xa lánh"}],"src":[{"part":2,"g":0}]},{"w":"galvanize","s":[{"p":["v"],"t":"kích động, khuấy động"}],"src":[{"part":2,"g":0}]},{"w":"anticipate","s":[{"p":["v"],"t":"dự đoán, lường trước"}],"src":[{"part":2,"g":0}]},{"w":"prescience","s":[{"p":[],"t":"khả năng tiên đoán"}],"src":[{"part":2,"g":0}]},{"w":"deem","s":[{"p":["v"],"t":"tưởng là, xem là"}],"src":[{"part":2,"g":0}]},{"w":"levy","s":[{"p":["v"],"t":"đánh thuế"}],"src":[{"part":2,"g":0}]},{"w":"uneventfully","s":[{"p":["adv"],"t":"một cách suôn sẻ"}],"src":[{"part":2,"g":0}]},{"w":"unwavering","s":[{"p":["adj"],"t":"kiên định, không thay đổi"}],"src":[{"part":2,"g":0}]},{"w":"radical","s":[{"p":["n"],"t":"một người cấp tiến (tin rằng cần phải có những thay đổi lớn)"}],"src":[{"part":2,"g":0}]},{"w":"insinuate","s":[{"p":["v"],"t":"len lỏi"}],"src":[{"part":2,"g":1}]},{"w":"breakthrough","s":[{"p":["n"],"t":"bước đột phá"}],"src":[{"part":2,"g":1}]},{"w":"transparency","s":[{"p":["n"],"t":"sự minh bạch"}],"src":[{"part":2,"g":1}]},{"w":"accuracy","s":[{"p":["n"],"t":"sự chính xác"}],"src":[{"part":2,"g":1}]},{"w":"transition","s":[{"p":["v"],"t":"chuyển dịch"}],"src":[{"part":2,"g":1}]},{"w":"turbulent","s":[{"p":["adj"],"t":"hỗn loạn"}],"src":[{"part":2,"g":1}]},{"w":"invigorate","s":[{"p":["v"],"t":"tiếp thêm sinh lực"}],"src":[{"part":2,"g":1}]},{"w":"thrive on","s":[{"p":["v"],"t":"phát triển mạnh nhờ..."}],"src":[{"part":2,"g":1}]},{"w":"dominance","s":[{"p":["n"],"t":"sự thống trị"}],"src":[{"part":2,"g":1}]},{"w":"jump-start","s":[{"p":["v"],"t":"kích thích phát triển"}],"src":[{"part":2,"g":1}]},{"w":"infrastructure","s":[{"p":["n"],"t":"cơ sở hạ tầng"}],"src":[{"part":2,"g":1}]},{"w":"brain drain","s":[{"p":["n"],"t":"chảy máu chất xám"}],"src":[{"part":2,"g":1}]},{"w":"futility","s":[{"p":["n"],"t":"sự vô ích"}],"src":[{"part":2,"g":1}]},{"w":"cynical","s":[{"p":["adj"],"t":"hoài nghi"}],"src":[{"part":2,"g":1}]},{"w":"fizzle","s":[{"p":["v"],"t":"thất bại"}],"src":[{"part":2,"g":1}]},{"w":"waft","s":[{"p":["v"],"t":"(mùi hương, khói) bay lơ lửng, lan tỏa"}],"src":[{"part":2,"g":1}]},{"w":"contemplate","s":[{"p":["v"],"t":"suy nghĩ, cân nhắc"}],"src":[{"part":2,"g":1}]},{"w":"tabulate","s":[{"p":["v"],"t":"lập bảng"}],"src":[{"part":2,"g":1}]},{"w":"nonsalarised","s":[{"p":["adj"],"t":"không được trả lương"}],"src":[{"part":2,"g":1}]},{"w":"keep track of","s":[{"p":["v"],"t":"theo dõi"}],"src":[{"part":2,"g":1}]},{"w":"cap","s":[{"p":["v"],"t":"chặn trên, chặn mức trần"}],"src":[{"part":2,"g":1}]},{"w":"daunting","s":[{"p":["adj"],"t":""}],"src":[{"part":2,"g":1}]},{"w":"asset","s":[{"p":["n"],"t":"tài sản"}],"src":[{"part":2,"g":1}]},{"w":"tangible","s":[{"p":["adj"],"t":"hiện hữu, có thể nhìn thấy"}],"src":[{"part":2,"g":1}]},{"w":"nonexcludable","s":[{"p":["adj"],"t":"không có sự ngoại trừ (dành cho tất cả mọi người)"}],"src":[{"part":2,"g":1}]},{"w":"nonrivalrous","s":[{"p":["adj"],"t":"không có sự cạnh tranh"}],"src":[{"part":2,"g":1}]},{"w":"commodities","s":[{"p":["n"],"t":"hàng hóa"}],"src":[{"part":2,"g":1}]},{"w":"unquantifiable","s":[{"p":["adj"],"t":"không đo lường được"}],"src":[{"part":2,"g":1}]},{"w":"appraise","s":[{"p":["v"],"t":"đánh giá, định giá"}],"src":[{"part":2,"g":1}]},{"w":"incident rate","s":[{"p":["n"],"t":"tỉ lệ mắc"}],"src":[{"part":2,"g":2}]},{"w":"mortality rate","s":[{"p":["n"],"t":"tỉ lệ chết"}],"src":[{"part":2,"g":2}]},{"w":"skewed","s":[{"p":["adj"],"t":"bị bóp méo, xuyên tạc"}],"src":[{"part":2,"g":2}]},{"w":"disproportionate","s":[{"p":["adj"],"t":"không cân xứng, không cân đối"}],"src":[{"part":2,"g":2}]},{"w":"cancer detection","s":[{"p":["n"],"t":"việc phát hiện ra ung thư"}],"src":[{"part":2,"g":2}]},{"w":"life expectancy","s":[{"p":["n"],"t":"tuổi thọ"}],"src":[{"part":2,"g":2}]},{"w":"oncological","s":[{"p":["adj"],"t":"thuộc về ung thư"}],"src":[{"part":2,"g":2}]},{"w":"genetic mutation","s":[{"p":["n"],"t":"sự đột biến gen"}],"src":[{"part":2,"g":2}]},{"w":"tumor mass","s":[{"p":["n"],"t":"khối u"}],"src":[{"part":2,"g":2}]},{"w":"contigent upon","s":[{"p":["adj"],"t":"phụ thuộc vào"}],"src":[{"part":2,"g":2}]},{"w":"prognosis","s":[{"p":["n"],"t":"tiên lượng"}],"src":[{"part":2,"g":2}]},{"w":"malignant","s":[{"p":["adj"],"t":"ác tính"}],"src":[{"part":2,"g":2}]},{"w":"fatal","s":[{"p":["adj"],"t":"gây chết người"}],"src":[{"part":2,"g":2}]},{"w":"incubation","s":[{"p":["n"],"t":"sự ủ bệnh, quá trình ủ bệnh"}],"src":[{"part":2,"g":2}]},{"w":"lie dormant","s":[{"p":["v"],"t":"nằm im"}],"src":[{"part":2,"g":2}]},{"w":"appalling","s":[{"p":["adj"],"t":"kinh hoàng, đáng sợ"}],"src":[{"part":2,"g":2}]},{"w":"efficacious","s":[{"p":["adj"],"t":"hiệu quả, hiệu nghiệm"}],"src":[{"part":2,"g":2}]},{"w":"downplay","s":[{"p":["v"],"t":"làm bớt nghiêm trọng"}],"src":[{"part":2,"g":2}]},{"w":"motor function","s":[{"p":["n"],"t":"chức năng vận động"}],"src":[{"part":2,"g":2}]},{"w":"brain tissue","s":[{"p":["n"],"t":"mô não"}],"src":[{"part":2,"g":2}]},{"w":"transmissible","s":[{"p":["adj"],"t":"có thể lây truyền"}],"src":[{"part":2,"g":2}]},{"w":"organism","s":[{"p":["n"],"t":"sinh vật, cơ thể"}],"src":[{"part":2,"g":2}]},{"w":"accumulate","s":[{"p":["v"],"t":"tích lũy lại"}],"src":[{"part":2,"g":2}]},{"w":"plague","s":[{"p":["n"],"t":"bệnh dịch"}],"src":[{"part":2,"g":2}]},{"w":"onset","s":[{"p":["n"],"t":"thời điểm phát bệnh"}],"src":[{"part":2,"g":2}]},{"w":"cervical cancer","s":[{"p":["n"],"t":"ung thư cổ tử cung"}],"src":[{"part":2,"g":2}]},{"w":"impair","s":[{"p":["v"],"t":"làm hỏng, làm suy yếu"}],"src":[{"part":2,"g":2}]},{"w":"viral","s":[{"p":["adj"],"t":"thuộc về virus, lan truyền nhanh"}],"src":[{"part":2,"g":2}]},{"w":"prone to","s":[{"p":["adj"],"t":"dễ mắc (bệnh gì đó)"}],"src":[{"part":2,"g":2}]},{"w":"single-handedly","s":[{"p":["adv"],"t":"tự mình, một mình"}],"src":[{"part":2,"g":2}]},{"w":"divergent","s":[{"p":["adj"],"t":"khác nhau"}],"src":[{"part":2,"g":3}]},{"w":"descend","s":[{"p":["v"],"t":"đi xuống"}],"src":[{"part":2,"g":3}]},{"w":"intermediary","s":[{"p":["adj"],"t":"trung gian"}],"src":[{"part":2,"g":3}]},{"w":"hierarchy","s":[{"p":["n"],"t":"hệ thống cấp bậc, việc phân cấp"}],"src":[{"part":2,"g":3}]},{"w":"transgression","s":[{"p":["n"],"t":"tội lỗi, sự vi phạm"}],"src":[{"part":2,"g":3}]},{"w":"torture","s":[{"p":["n"],"t":"sự tra tấn, tra khảo"}],"src":[{"part":2,"g":3}]},{"w":"archaeological","s":[{"p":["adj"],"t":"thuộc khảo cổ học"}],"src":[{"part":2,"g":3}]},{"w":"epoch","s":[{"p":["n"],"t":"kỷ nguyên"}],"src":[{"part":2,"g":3}]},{"w":"aesthetic","s":[{"p":["adj"],"t":"thuộc về thẩm mỹ"}],"src":[{"part":2,"g":3}]},{"w":"myths","s":[{"p":["n"],"t":"một thứ mà nhiều người tin là thật nhưng không phải sự thật"}],"src":[{"part":2,"g":3}]},{"w":"attribute....to","s":[{"p":["v"],"t":"đổ cho, gán cho, cho là ....do"}],"src":[{"part":2,"g":3}]},{"w":"fanciful","s":[{"p":["adj"],"t":"do tưởng tượng, huyền ảo"}],"src":[{"part":2,"g":3}]},{"w":"trump","s":[{"p":["v"],"t":"mạnh hơn, thắng"}],"src":[{"part":2,"g":3}]},{"w":"cremate","s":[{"p":["v"],"t":"hỏa táng"}],"src":[{"part":2,"g":3}]},{"w":"funerary","s":[{"p":["adj"],"t":"thuộc về tang lễ"}],"src":[{"part":2,"g":3}]},{"w":"ritual","s":[{"p":["n"],"t":"nghi thức, nghi lễ"}],"src":[{"part":2,"g":3}]},{"w":"eschew","s":[{"p":["v"],"t":"tránh làm gì đó, từ bỏ làm gì đó"}],"src":[{"part":2,"g":3}]},{"w":"corroborate","s":[{"p":["v"],"t":"minh chứng cho"}],"src":[{"part":2,"g":3}]},{"w":"ramifications","s":[{"p":["n"],"t":"hậu quả, sự phân nhánh"}],"src":[{"part":2,"g":3}]},{"w":"precursor","s":[{"p":["n"],"t":"tiền thân"}],"src":[{"part":2,"g":3}]},{"w":"epic","s":[{"p":["adj"],"t":"hoành tráng, anh hùng ca"}],"src":[{"part":2,"g":3}]},{"w":"topographical","s":[{"p":["adj"],"t":"thuộc về địa hình"}],"src":[{"part":2,"g":3}]},{"w":"revival","s":[{"p":["n"],"t":"sự hồi sinh, phục hưng"}],"src":[{"part":2,"g":3}]},{"w":"milieu","s":[{"p":["n"],"t":"hoàn cảnh, môi trường"}],"src":[{"part":2,"g":3}]},{"w":"yearning","s":[{"p":["n"],"t":"sự khát khao"}],"src":[{"part":2,"g":3}]},{"w":"undergo","s":[{"p":["v"],"t":"trải qua"}],"src":[{"part":2,"g":3}]},{"w":"prevail","s":[{"p":["v"],"t":"thắng thế, chiếm ưu thế"}],"src":[{"part":2,"g":3}]},{"w":"transcend","s":[{"p":["v"],"t":"vượt qua, vượt quá"}],"src":[{"part":2,"g":3}]},{"w":"poignantly","s":[{"p":["adv"],"t":"một cách sâu sắc"}],"src":[{"part":2,"g":3}]},{"w":"perseverance","s":[{"p":["n"],"t":"tính kiên trì, sự bền chí"}],"src":[{"part":2,"g":3}]},{"w":"ventilation","s":[{"p":["n"],"t":"sự thông gió, thông hơi"}],"src":[{"part":2,"g":4}]},{"w":"bottling-up effect","s":[{"p":["n"],"t":"hiệu ứng \"đóng chai\" - không khí bị khóa lại trong phòng kín"}],"src":[{"part":2,"g":4}]},{"w":"exposure","s":[{"p":["n"],"t":"sự tiếp xúc"}],"src":[{"part":2,"g":4}]},{"w":"naturally occuring","s":[{"p":["adj"],"t":"xảy ra tự nhiên, có sẵn trong tự nhiên"}],"src":[{"part":2,"g":4}]},{"w":"hazardous","s":[{"p":["adj"],"t":"độc hại, nguy hiểm"}],"src":[{"part":2,"g":4}]},{"w":"privileged","s":[{"p":["adj"],"t":"được đặc quyền"}],"src":[{"part":2,"g":4}]},{"w":"expel","s":[{"p":["v"],"t":"tống, đẩy ra"}],"src":[{"part":2,"g":4}]},{"w":"pivotal","s":[{"p":["adj"],"t":"quan trọng, có tính then chốt"}],"src":[{"part":2,"g":4}]},{"w":"precipitation","s":[{"p":["n"],"t":"lượng mưa"}],"src":[{"part":2,"g":4}]},{"w":"lag","s":[{"p":["n"],"t":"sự tụt hậu, chậm trễ"}],"src":[{"part":2,"g":4}]},{"w":"proclivity","s":[{"p":["n"],"t":"xu hướng, khuynh hướng"}],"src":[{"part":2,"g":4}]},{"w":"alleviate","s":[{"p":["v"],"t":"làm dịu bớt, làm giảm"}],"src":[{"part":2,"g":4}]},{"w":"proximity","s":[{"p":["n"],"t":"sự gần, độ gần"}],"src":[{"part":2,"g":4}]},{"w":"pathogenicity","s":[{"p":["n"],"t":"khả năng gây bệnh"}],"src":[{"part":2,"g":4}]},{"w":"entire suite","s":[{"p":["n"],"t":"cả bộ, toàn bộ"}],"src":[{"part":2,"g":4}]},{"w":"adverse","s":[{"p":["adj"],"t":"tiêu cực, bất lợi"}],"src":[{"part":2,"g":4}]},{"w":"aggravation","s":[{"p":["n"],"t":"làm thêm trầm trọng"}],"src":[{"part":2,"g":4}]},{"w":"acute","s":[{"p":["adj"],"t":"cấp tính, nghiêm trọng"}],"src":[{"part":2,"g":4}]},{"w":"vague","s":[{"p":["adj"],"t":"mơ hồ, không rõ ràng"}],"src":[{"part":2,"g":4}]},{"w":"circulation","s":[{"p":["n"],"t":"sự lưu thông"}],"src":[{"part":2,"g":4}]},{"w":"occupant","s":[{"p":["n"],"t":"người cư ngụ"}],"src":[{"part":2,"g":4}]},{"w":"maintenance","s":[{"p":["n"],"t":"sự bảo dưỡng"}],"src":[{"part":2,"g":4}]},{"w":"mitigate","s":[{"p":["v"],"t":"làm giảm bớt"}],"src":[{"part":2,"g":4}]},{"w":"high-efficiency","s":[{"p":["n"],"t":"hiệu suất cao"}],"src":[{"part":2,"g":4}]},{"w":"increment","s":[{"p":["n"],"t":"sự tăng lên"}],"src":[{"part":2,"g":4}]},{"w":"exceedingly","s":[{"p":["adv"],"t":"quá chừng, cực kỳ"}],"src":[{"part":2,"g":4}]},{"w":"dehumidifier","s":[{"p":["n"],"t":"máy hút ẩm"}],"src":[{"part":2,"g":4}]},{"w":"at full capacity","s":[{"p":["adv"],"t":"hết công suất"}],"src":[{"part":2,"g":4}]},{"w":"solar panels","s":[{"p":["n"],"t":"tấm năng lượng mặt trời"}],"src":[{"part":2,"g":4}]},{"w":"seep","s":[{"p":["v"],"t":"rỉ ra, thấm qua"}],"src":[{"part":2,"g":4}]}]</script>
+<script>
+(function(){
+"use strict";
+var DATA=JSON.parse(document.getElementById("data").textContent);
+var GROUPS=["Vàng","Xanh dương","Cam","Xanh lá","Xám"];
+var POSLIST=[["n","n."],["v","v."],["adj","adj."],["adv","adv."],["other","Khác"]];
+var POSLABEL={n:"n.",v:"v.",adj:"adj.",adv:"adv.",prep:"prep."};
+
+/* ---------- storage (per-viewer convenience only) ---------- */
+var mem={};
+function sget(k){try{var v=localStorage.getItem(k);return v===null?(mem[k]===undefined?null:mem[k]):v}catch(e){return mem[k]===undefined?null:mem[k]}}
+function sset(k,v){mem[k]=v;try{localStorage.setItem(k,v)}catch(e){}}
+var favs=new Set();try{JSON.parse(sget("trs6-fav")||"[]").forEach(function(w){favs.add(w)})}catch(e){}
+
+/* ---------- folding for accent-insensitive search ---------- */
+function fold(s){
+  var b="",map=[];
+  for(var i=0;i<s.length;i++){
+    var ch=s[i],f=ch.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+    if(ch==="đ"||ch==="Đ")f="d";
+    for(var j=0;j<f.length;j++){b+=f[j];map.push(i)}
+  }
+  return {b:b,map:map};
+}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function hl(text,q){
+  if(!q)return esc(text);
+  var f=fold(text),out="",last=0,i=f.b.indexOf(q);
+  if(i<0)return esc(text);
+  while(i>=0){
+    var s=f.map[i],e=f.map[i+q.length-1]+1;
+    out+=esc(text.slice(last,s))+"<mark>"+esc(text.slice(s,e))+"</mark>";
+    last=e;i=f.b.indexOf(q,i+q.length);
+  }
+  return out+esc(text.slice(last));
+}
+
+DATA.forEach(function(e,i){
+  e.i=i;
+  e.fw=fold(e.w).b;
+  e.fm=fold(e.s.map(function(s){return s.t}).join(" | ")).b;
+  e.lc=e.w.charAt(0).toLowerCase();
+  e.pk=e.s.reduce(function(a,s){(s.p.length?s.p:["other"]).forEach(function(p){a.push(["n","v","adj","adv"].indexOf(p)>=0?p:"other")});return a},[]);
+});
+document.getElementById("total").textContent=DATA.length;
+
+/* ---------- state ---------- */
+var st={q:"",part:0,groups:new Set(),poss:new Set(),sort:sget("trs6-sort")||"file",fav:false,hide:sget("trs6-hide")==="1"};
+var $=function(id){return document.getElementById(id)};
+var qEl=$("q"),listEl=$("list"),emptyEl=$("empty"),app=$("app");
+
+/* ---------- build filter chips ---------- */
+GROUPS.forEach(function(n,i){
+  var b=document.createElement("button");b.type="button";b.className="chip";b.dataset.v=i;b.setAttribute("aria-pressed","false");
+  b.innerHTML='<span class="dot" style="--c:var(--g'+i+')"></span>'+n;$("groups").appendChild(b);
+});
+POSLIST.forEach(function(p){
+  var b=document.createElement("button");b.type="button";b.className="chip";b.dataset.v=p[0];b.setAttribute("aria-pressed","false");
+  b.textContent=p[1];$("poss").appendChild(b);
+});
+$("sort").value=st.sort;
+$("hide").setAttribute("aria-pressed",st.hide);
+
+/* ---------- filtering ---------- */
+function srcOk(s){return (st.part===0||s.part===st.part)&&(st.groups.size===0||st.groups.has(s.g))}
+function relevance(e,q){
+  var k=e.fw.indexOf(q);
+  if(e.fw===q)return 0;
+  if(k===0)return 1;
+  if(k>0){return (" "+e.fw).indexOf(" "+q)>=0?2:3}
+  return e.fm.indexOf(q)>=0?4:-1;
+}
+function compute(){
+  var q=fold(st.q.trim()).b.replace(/\s+/g," ");
+  var res=[];
+  DATA.forEach(function(e){
+    if(!e.src.some(srcOk))return;
+    if(st.poss.size&&!e.pk.some(function(p){return st.poss.has(p)}))return;
+    if(st.fav&&!favs.has(e.w))return;
+    var r=0;
+    if(q){r=relevance(e,q);if(r<0)return}
+    res.push({e:e,r:r});
+  });
+  if(q)res.sort(function(a,b){return a.r-b.r||a.e.fw.localeCompare(b.e.fw)});
+  else if(st.sort==="az")res.sort(function(a,b){return a.e.fw.localeCompare(b.e.fw)});
+  return {items:res,q:q};
+}
+
+/* ---------- render ---------- */
+var ICON_SAY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+var ICON_STAR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
+var canSpeak=("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window);
+
+function senseHTML(s,q){
+  var pos=s.p.length?s.p.map(function(p){var c=["n","v","adj","adv"].indexOf(p)>=0?p:"x";return '<span class="pos pos-'+c+'">'+(POSLABEL[p]||p)+'</span>'}).join(""):"";
+  var t=s.t?hl(s.t,q):'<span class="none">Chưa có nghĩa trong file gốc</span>';
+  return '<p class="sense">'+pos+'<span class="t">'+t+'</span></p>';
+}
+function entryHTML(e,q){
+  var f=favs.has(e.w);
+  var src=e.src.map(function(s){return '<span><i class="dot" style="--c:var(--g'+s.g+')"></i>Part '+s.part+' · '+GROUPS[s.g]+'</span>'}).join("");
+  return '<li class="entry'+(st.revealAll?" shown":"")+'" data-i="'+e.i+'">'+
+    '<div><h3 class="w">'+hl(e.w,q)+'</h3><div class="src">'+src+'</div></div>'+
+    '<div class="mean" tabindex="0">'+e.s.map(function(s){return senseHTML(s,q)}).join("")+'</div>'+
+    '<div class="acts">'+(canSpeak?'<button type="button" class="ib say" data-a="say" aria-label="Nghe phát âm '+esc(e.w)+'" title="Nghe phát âm">'+ICON_SAY+'</button>':"")+
+    '<button type="button" class="ib star" data-a="star" aria-pressed="'+f+'" aria-label="Lưu '+esc(e.w)+'" title="Lưu từ này">'+ICON_STAR+'</button></div></li>';
+}
+function render(){
+  var c=compute(),items=c.items,html="",lastKey=null,letters=[];
+  app.classList.toggle("has-q",st.q.length>0);
+  app.classList.toggle("hide",st.hide);
+  var showAZ=!c.q&&st.sort==="az";
+  items.forEach(function(it){
+    var e=it.e;
+    if(!c.q){
+      if(st.sort==="az"){
+        var L=/[a-z]/.test(e.lc)?e.lc:"#";
+        if(L!==lastKey){lastKey=L;letters.push(L);html+='<li class="sect letter" id="L-'+L.charCodeAt(0)+'">'+L+'</li>'}
+      }else{
+        var s0=e.src.filter(srcOk)[0]||e.src[0],k=s0.part+"-"+s0.g;
+        if(k!==lastKey){lastKey=k;html+='<li class="sect"><i class="dot" style="--c:var(--g'+s0.g+')"></i>Part '+s0.part+' · Nhóm '+GROUPS[s0.g].toLowerCase()+'</li>'}
+      }
+    }
+    html+=entryHTML(e,c.q);
+  });
+  listEl.innerHTML=html;
+  listEl.hidden=items.length===0;
+  var az=$("az");
+  if(showAZ&&letters.length>1){az.hidden=false;az.innerHTML=letters.map(function(l){return '<button type="button" data-l="'+l.charCodeAt(0)+'" aria-label="Đến chữ '+l.toUpperCase()+'">'+l+'</button>'}).join("")}
+  else az.hidden=true;
+  $("count").innerHTML="Hiển thị <b>"+items.length+"</b> / "+DATA.length+" mục từ";
+  var filtered=st.q||st.part||st.groups.size||st.poss.size||st.fav;
+  $("reset").hidden=!filtered;
+  $("favn").textContent=favs.size;
+  if(items.length===0){
+    emptyEl.hidden=false;
+    emptyEl.innerHTML=st.fav&&!st.q&&favs.size===0
+      ?'<strong>Chưa có từ nào được lưu</strong>Bấm biểu tượng ngôi sao ở mỗi từ để lưu lại và ôn sau.'
+      :'<strong>Không tìm thấy kết quả</strong>'+(st.q?'Không có từ nào khớp với “'+esc(st.q.trim())+'”. Thử gõ ngắn hơn hoặc bỏ bớt bộ lọc.':'Không có từ nào khớp bộ lọc hiện tại.');
+  }else emptyEl.hidden=true;
+}
+
+/* ---------- events ---------- */
+qEl.addEventListener("input",function(){st.q=qEl.value;render()});
+$("clear").addEventListener("click",function(){qEl.value="";st.q="";render();qEl.focus()});
+$("part").addEventListener("click",function(ev){
+  var b=ev.target.closest("button");if(!b)return;
+  st.part=+b.dataset.v;
+  Array.prototype.forEach.call($("part").children,function(x){x.setAttribute("aria-pressed",x===b)});
+  render();
+});
+function multi(id,set,conv){
+  $(id).addEventListener("click",function(ev){
+    var b=ev.target.closest("button");if(!b)return;
+    var v=conv(b.dataset.v);
+    if(set.has(v)){set.delete(v);b.setAttribute("aria-pressed","false")}else{set.add(v);b.setAttribute("aria-pressed","true")}
+    render();
+  });
+}
+multi("groups",st.groups,Number);
+multi("poss",st.poss,String);
+$("sort").addEventListener("change",function(){st.sort=this.value;sset("trs6-sort",st.sort);render()});
+$("fav").addEventListener("click",function(){st.fav=!st.fav;this.setAttribute("aria-pressed",st.fav);render()});
+$("hide").addEventListener("click",function(){
+  st.hide=!st.hide;sset("trs6-hide",st.hide?"1":"0");this.setAttribute("aria-pressed",st.hide);render();
+});
+$("reset").addEventListener("click",function(){
+  st.q="";qEl.value="";st.part=0;st.groups.clear();st.poss.clear();st.fav=false;
+  Array.prototype.forEach.call($("part").children,function(x){x.setAttribute("aria-pressed",x.dataset.v==="0")});
+  Array.prototype.forEach.call(document.querySelectorAll("#groups .chip,#poss .chip"),function(x){x.setAttribute("aria-pressed","false")});
+  $("fav").setAttribute("aria-pressed","false");
+  render();
+});
+$("az").addEventListener("click",function(ev){
+  var b=ev.target.closest("button");if(!b)return;
+  var t=$("L-"+b.dataset.l);if(t)t.scrollIntoView({behavior:"smooth",block:"start"});
+});
+function toggleStar(w){
+  if(favs.has(w))favs.delete(w);else favs.add(w);
+  sset("trs6-fav",JSON.stringify(Array.from(favs)));
+}
+var say={utt:null,btn:null};
+listEl.addEventListener("click",function(ev){
+  var li=ev.target.closest(".entry");if(!li)return;
+  var e=DATA[+li.dataset.i],btn=ev.target.closest("button[data-a]");
+  if(btn){
+    if(btn.dataset.a==="star"){
+      toggleStar(e.w);
+      var on=favs.has(e.w);btn.setAttribute("aria-pressed",on);$("favn").textContent=favs.size;
+      if(st.fav&&!on)render();
+    }else if(btn.dataset.a==="say"&&canSpeak){
+      try{
+        speechSynthesis.cancel();
+        var u=new SpeechSynthesisUtterance(e.w);u.lang="en-US";u.rate=.9;
+        btn.classList.add("on");u.onend=u.onerror=function(){btn.classList.remove("on")};
+        speechSynthesis.speak(u);
+      }catch(x){btn.classList.remove("on")}
+    }
+    return;
+  }
+  if(st.hide&&ev.target.closest(".mean"))li.classList.toggle("shown");
+});
+listEl.addEventListener("keydown",function(ev){
+  if((ev.key==="Enter"||ev.key===" ")&&st.hide&&ev.target.classList.contains("mean")){ev.preventDefault();ev.target.closest(".entry").classList.toggle("shown")}
+});
+document.addEventListener("keydown",function(ev){
+  var tag=(document.activeElement||{}).tagName;
+  if(ev.key==="/"&&tag!=="INPUT"&&tag!=="SELECT"&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();qEl.focus();qEl.select()}
+  else if(ev.key==="Escape"&&document.activeElement===qEl&&qEl.value){qEl.value="";st.q="";render()}
+});
+
+render();
+})();
+</script>
+
+</body></html>
